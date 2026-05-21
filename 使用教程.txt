@@ -1,0 +1,230 @@
+================================================================================
+                    MathModel Skill 使用教程
+          数学建模论文自动生成 + Nature 期刊级图表制作
+================================================================================
+
+【目录】
+  一、环境要求
+  二、快速开始（5 分钟上手）
+  三、完整工作流详解
+  四、图表制作（nature-figure 标准）
+  五、输出文件说明
+  六、常见问题排查
+  七、进阶技巧
+
+================================================================================
+一、环境要求
+================================================================================
+
+  - Python 3.9+
+  - 已安装依赖：pip install -r requirements.txt
+  - Claude Code（或 Codex、Trae）
+
+  项目目录结构：
+  your-project/
+  ├── .claude/skills/        # 19 个 skill（10 个数学建模 + 9 个学术写作）
+  ├── CLAUDE.md              # 全局工作流配置
+  ├── requirements.txt       # Python 依赖
+  ├── problem_files/         # 【你需要准备的】放赛题 PDF 和附件数据
+  ├── crawled_data/          # 【可选】放外部补充数据
+  └── paper_output/          # 【自动生成】所有输出产物
+
+================================================================================
+二、快速开始（5 分钟上手）
+================================================================================
+
+  第 1 步：准备赛题
+    把官方赛题 PDF/Word 和所有附件数据文件放入 problem_files/ 目录。
+    例如：
+      problem_files/
+      ├── 2024国赛B题.pdf
+      ├── 附件1-数据.xlsx
+      └── 附件2-数据.csv
+
+  第 2 步：安装依赖
+    pip install -r requirements.txt
+
+  第 3 步：对 Claude Code 说
+    "开始生成数学建模论文"
+
+    Agent 会自动按以下流程执行：
+    读题 → 拆题 → 模型路线 → 数据处理 → 图表生成(nature-figure标准)
+    → 建模计算 → 证据门禁 → 正式写作 → Word排版 → 格式门禁 → 最终QA
+
+  第 4 步：查看结果
+    完成后优先打开：
+    - paper_output/final_paper.docx        （最终 Word 论文）
+    - paper_output/final_paper_source.md   （Markdown 源稿）
+    - paper_output/qa/evidence_gate_report.md    （证据门禁报告）
+    - paper_output/format_check_report.md        （格式检查报告）
+
+================================================================================
+三、完整工作流详解
+================================================================================
+
+  阶段                  负责 Skill                          输出产物
+  ─────────────────────────────────────────────────────────────────
+  1. 赛题解析           problem-doc-model-selector           problem_analysis.json
+  2. 模型路线与评分     modeling-paper-rubric-and-           model_route.json
+                         model-selector                      rubric_alignment.json
+  3. 外部数据获取       authoritative-data-harvester         crawled_data/
+  4. 数据清洗与图表计划 data-cleaning-and-visualization      data_plan.json
+                                                            visualization_plan.json
+                                                            figure_index.json
+                                                            data_cleaned/
+  5. 正式图表绘制       nature-figure                        paper_output/figures/*.svg
+                                                            paper_output/code/visualization/
+  6. 建模计算与结果     model-code-and-result-generator      model_results.json
+                                                            metrics.json
+                                                            conclusions.json
+  7. 证据门禁(QA)       quality-assurance-auditor            tasks.json
+                                                            evidence_gate_report.md
+  8. 正式论文写作       paper-formal-writer                  paper_outline.json
+                                                            final_paper_source.md
+                                                            final_paper.docx
+  9. 格式门禁           paper-formal-writer                  format_check_report.md
+ 10. 最终 QA            quality-assurance-auditor            最终一致性报告
+
+================================================================================
+四、图表制作（nature-figure 标准）
+================================================================================
+
+  所有论文正式图表遵循 nature-figure 标准，核心流程：
+
+  4.1 Figure Contract（图表契约）—— 写代码之前必须明确
+    1. 核心结论：这张图要证明什么？（一句话）
+    2. 证据链：每个子图提供什么独立证据？
+    3. 图表原型：quantitative-grid / schematic-led-composite /
+                 image-plate+quant / asymmetric-mixed-modality
+    4. 导出格式：SVG(主) + PDF + TIFF
+
+  4.2 硬性规则
+    - SVG 优先：主输出为 SVG，文字可编辑、可选中文
+    - 统一调色板：使用 PALETTE 或 PALETTE_NMI_PASTEL
+    - 多面板架构：每个面板回答不同的科学问题，杜绝信息冗余
+    - 字体：Arial / Helvetica，svg.fonttype = 'none'
+    - 坐标轴：右、上 spines 关闭
+    - 标签：小写粗体 a, b, c
+
+  4.3 颜色语义映射
+    蓝色系  = 你的方法/模型（hero series）
+    绿色系  = 正向改进/增益
+    红色系  = 基线对比/下降
+    灰色系  = 中性参考/背景
+    金色/青色/紫色 = 谨慎使用，仅作点缀
+
+  4.4 输出规格
+    - SVG：可编辑矢量图（主要格式，用于论文排版）
+    - PDF：印刷级矢量图
+    - TIFF：600 dpi 光栅图（期刊投稿备用）
+    - 图表文件统一放在 paper_output/figures/
+
+================================================================================
+五、输出文件说明
+================================================================================
+
+  paper_output/
+  ├── final_paper.docx              ★ 最终 Word 论文（主要交付物）
+  ├── final_paper_source.md         ★ Agent 全局写作的 Markdown 源稿
+  ├── OUTPUT_LAYOUT.md              输出位置说明
+  ├── plan/
+  │   ├── model_route.json          每问模型路线与验证计划
+  │   ├── paper_outline.json        正式论文大纲契约
+  │   ├── data_plan.json            数据字段与清洗任务
+  │   ├── visualization_plan.json   图表计划与用途
+  │   ├── rubric_alignment.json     评分点映射
+  │   └── scoring_strategy.md       评分闭环策略
+  ├── figures/
+  │   ├── fig_q1_1.svg              ★ 问题1图1（矢量主格式）
+  │   ├── fig_q1_1.pdf              印刷级 PDF
+  │   └── ...                       其他论文图表
+  ├── results/
+  │   ├── model_results.json        模型输出证据
+  │   ├── metrics.json              评价指标
+  │   └── conclusions.json          结构化结论
+  ├── tables/
+  │   └── table_index.json          论文表格索引
+  ├── qa/
+  │   ├── evidence_gate_report.md   ★ 证据门禁报告（需显示 PASS）
+  │   └── tasks.json                微单元任务清单
+  ├── format_check_report.md        ★ 格式门禁报告（需显示 PASS）
+  ├── data_cleaned/                 清洗后的数据
+  └── code/
+      ├── data_processing/          当前赛题数据处理脚本
+      ├── visualization/            当前赛题绘图脚本(nature-figure 标准)
+      ├── modeling/                 当前赛题 q1/q2/q3 建模脚本
+      └── qa/                       当前赛题检查脚本
+
+  ★ = 最终交付必须通过门禁才算正式稿
+
+================================================================================
+六、常见问题排查
+================================================================================
+
+  Q: 报错"problem_files 为空"
+  A: 把赛题 PDF 和附件数据放进 problem_files/ 目录后重试。
+
+  Q: Word 生成了但被告知"不是最终稿"
+  A: 检查两个门禁报告是否都显示 PASS：
+     - paper_output/qa/evidence_gate_report.md
+     - paper_output/format_check_report.md
+     常见原因：字数不足 18000、缺少三级标题、图表未引用、证据缺失。
+
+  Q: 图表没有按 nature-figure 标准生成
+  A: 检查 paper_output/code/visualization/ 下的绘图脚本是否：
+     - 设置了 svg.fonttype = 'none'
+     - 使用了 PALETTE 或 PALETTE_NMI_PASTEL 配色
+     - 主输出为 .svg 而非 .png
+     - 关闭了右侧和顶部 spines
+
+  Q: 代码没有跑通
+  A: 查看 paper_output/code/ 下的脚本，让 Agent 修复。
+     注意：当前赛题代码只放在 paper_output/code/，
+     不要写回 .claude/skills/ 目录。
+
+  Q: 只想重做某一个阶段
+  A: 直接对 Agent 说，例如：
+     - "只重新生成图表"        → 触发 data-cleaning-and-visualization + nature-figure
+     - "只检查论文格式"        → 触发 paper-formal-writer 的格式门禁
+     - "只做数据清洗"          → 触发 data-cleaning-and-visualization
+     - "重新画图2"             → 触发 nature-figure
+
+  Q: Windows 终端出现 GBK 编码错误
+  A: 先运行：$env:PYTHONIOENCODING="utf-8"
+
+================================================================================
+七、进阶技巧
+================================================================================
+
+  7.1 使用 nature-* 系列 skill（学术写作辅助）
+    - "润色这段摘要"                    → nature-polishing
+    - "把这篇论文转成组会 PPT"           → nature-paper2ppt
+    - "帮我精读这篇论文"                 → nature-reader
+    - "生成 Nature 风格的投稿信"         → nature-writing
+    - "搜索相关文献"                     → nature-academic-search
+    - "格式化参考文献"                   → nature-citation
+    - "写审稿回复信"                     → nature-response
+    - "生成数据可用性声明"               → nature-data
+
+  7.2 图表后端选择
+    数学建模场景默认使用 Python（matplotlib/seaborn）。
+    如果需要使用 R（ggplot2），在生成图表前明确告诉 Agent："用 R 画图"。
+
+  7.3 自定义图表风格
+    如需调整配色或样式，告诉 Agent 具体需求，例如：
+    - "使用 NMI pastel 低饱和度配色"
+    - "图例放在图下方"
+    - "面板标签用大写字母"
+
+  7.4 增量修改
+    论文生成后如需修改某一部分，可以：
+    - "在论文第 3 节增加一张敏感性分析图"
+    - "把图 2 的柱状图改成热力图"
+    - "更新附件 1 的数据后重新计算所有结果"
+
+================================================================================
+                            版本信息
+  MathModel Skill v5.0 (10 skills) + nature-skills v1.0.0 (9 skills)
+  图表标准：nature-figure（基于 figures4papers, Nature Machine Intelligence）
+  安装日期：2026-05-21
+================================================================================
