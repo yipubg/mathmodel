@@ -300,8 +300,11 @@ def add_index_figure(document: Document, figure_id: str, figure_lookup: dict[str
     if not item:
         return False
     caption = item.get("caption") or item.get("title") or figure_id
+    # Extract figure number from figure_id (e.g., "fig1" → "1")
+    fig_num_match = re.search(r'(\d+)', figure_id)
+    fig_num = fig_num_match.group(1) if fig_num_match else ""
     if not str(caption).startswith("图"):
-        caption = f"图 {caption}"
+        caption = f"图{fig_num} {caption}"
     return add_image(document, resolve_path(str(item.get("path") or item.get("expected_path") or "")), str(caption))
 
 

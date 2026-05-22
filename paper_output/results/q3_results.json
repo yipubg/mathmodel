@@ -1,0 +1,156 @@
+{
+  "pricing_plan": {
+    "G": {
+      "助餐": 7.5,
+      "日间照料": 15.0,
+      "上门护理": 28.5,
+      "康复理疗": 19.599999999999998,
+      "助浴": 23.75,
+      "紧急救助": 0
+    },
+    "I": {
+      "助餐": 7.5,
+      "日间照料": 14.0,
+      "上门护理": 27.0,
+      "康复理疗": 28.0,
+      "助浴": 17.5,
+      "紧急救助": 0
+    },
+    "E": {
+      "助餐": 7.5,
+      "日间照料": 15.0,
+      "上门护理": 30.0,
+      "康复理疗": 23.8,
+      "助浴": 20.0,
+      "紧急救助": 0
+    }
+  },
+  "station_profits": {
+    "G": {
+      "annual_revenue": 21936158.0,
+      "annual_subsidy": 949000,
+      "annual_direct_cost": 23017272.0,
+      "annual_operating_cost": 1628500.0,
+      "annual_profit": -132114.0,
+      "profit_rate": -1.0811
+    },
+    "I": {
+      "annual_revenue": 22334895.0,
+      "annual_subsidy": 949000,
+      "annual_direct_cost": 23522921.0,
+      "annual_operating_cost": 1628500.0,
+      "annual_profit": -239026.0,
+      "profit_rate": -1.1468
+    },
+    "E": {
+      "annual_revenue": 6832360.0,
+      "annual_subsidy": 365000,
+      "annual_direct_cost": 7023921.0,
+      "annual_operating_cost": 739000.0,
+      "annual_profit": 173439.0,
+      "profit_rate": -0.7653
+    }
+  },
+  "accessibility_summary": [
+    {
+      "elderly_type": "半失能",
+      "total_elderly": 1480,
+      "affordable_count": 1480.0,
+      "avg_burden": 0.20926999999999998,
+      "avg_monthly_cost": 674.48,
+      "accessibility_rate": 1.0
+    },
+    {
+      "elderly_type": "失能",
+      "total_elderly": 1163,
+      "affordable_count": 560.0,
+      "avg_burden": 0.3134,
+      "avg_monthly_cost": 1010.0200000000001,
+      "accessibility_rate": 0.4815
+    },
+    {
+      "elderly_type": "自理",
+      "total_elderly": 4937,
+      "affordable_count": 4937.0,
+      "avg_burden": 0.08614000000000001,
+      "avg_monthly_cost": 277.74,
+      "accessibility_rate": 1.0
+    }
+  ],
+  "satisfaction_by_community": {
+    "A": {},
+    "B": {
+      "total": 0.9199999999999999,
+      "components": {
+        "s1": 0.6,
+        "s2": 1.0,
+        "s3": 1.0
+      }
+    },
+    "C": {
+      "total": 0.98,
+      "components": {
+        "s1": 0.9,
+        "s2": 1.0,
+        "s3": 1.0
+      }
+    },
+    "D": {
+      "total": 0.98,
+      "components": {
+        "s1": 0.9,
+        "s2": 1.0,
+        "s3": 1.0
+      }
+    },
+    "E": {
+      "total": 1.0,
+      "components": {
+        "s1": 1.0,
+        "s2": 1.0,
+        "s3": 1.0
+      }
+    },
+    "F": {
+      "total": 0.9590000000000001,
+      "components": {
+        "s1": 0.9,
+        "s2": 0.93,
+        "s3": 1.0
+      }
+    },
+    "G": {
+      "total": 0.98,
+      "components": {
+        "s1": 0.9,
+        "s2": 1.0,
+        "s3": 1.0
+      }
+    },
+    "H": {
+      "total": 0.95,
+      "components": {
+        "s1": 0.75,
+        "s2": 1.0,
+        "s3": 1.0
+      }
+    },
+    "I": {
+      "total": 0.9550000000000001,
+      "components": {
+        "s1": 1.0,
+        "s2": 0.85,
+        "s3": 1.0
+      }
+    },
+    "J": {
+      "total": 0.905,
+      "components": {
+        "s1": 0.75,
+        "s2": 0.85,
+        "s3": 1.0
+      }
+    }
+  },
+  "avg_satisfaction": 0.9587777777777777
+}

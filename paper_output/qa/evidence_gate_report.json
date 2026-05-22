@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0",
+  "generated_by": "quality-assurance-auditor/scripts/evidence_gate.py",
+  "generated_at": "2026-05-22T14:59:30",
+  "status": "PASS",
+  "failures": [],
+  "warnings": [
+    "Q1: tasks.json 中没有对应问题任务，正式写作时需补齐任务追踪",
+    "Q2: tasks.json 中没有对应问题任务，正式写作时需补齐任务追踪",
+    "Q3: tasks.json 中没有对应问题任务，正式写作时需补齐任务追踪",
+    "Q4: tasks.json 中没有对应问题任务，正式写作时需补齐任务追踪"
+  ],
+  "questions": [
+    {
+      "question_id": "Q1",
+      "status": "PASS",
+      "failures": [],
+      "warnings": [
+        "tasks.json 中没有对应问题任务，正式写作时需补齐任务追踪"
+      ],
+      "has_result": true,
+      "metric_count": 1,
+      "conclusion_count": 1,
+      "figure_count": 1,
+      "table_count": 2
+    },
+    {
+      "question_id": "Q2",
+      "status": "PASS",
+      "failures": [],
+      "warnings": [
+        "tasks.json 中没有对应问题任务，正式写作时需补齐任务追踪"
+      ],
+      "has_result": true,
+      "metric_count": 1,
+      "conclusion_count": 1,
+      "figure_count": 1,
+      "table_count": 1
+    },
+    {
+      "question_id": "Q3",
+      "status": "PASS",
+      "failures": [],
+      "warnings": [
+        "tasks.json 中没有对应问题任务，正式写作时需补齐任务追踪"
+      ],
+      "has_result": true,
+      "metric_count": 1,
+      "conclusion_count": 1,
+      "figure_count": 1,
+      "table_count": 1
+    },
+    {
+      "question_id": "Q4",
+      "status": "PASS",
+      "failures": [],
+      "warnings": [
+        "tasks.json 中没有对应问题任务，正式写作时需补齐任务追踪"
+      ],
+      "has_result": true,
+      "metric_count": 1,
+      "conclusion_count": 1,
+      "figure_count": 1,
+      "table_count": 1
+    }
+  ]
+}

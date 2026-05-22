@@ -1,0 +1,8 @@
+﻿field,sample_rows,non_null_count,missing_count,inferred_type,mean,std,min,max
+community,10,10,0,text,,,,
+total_pop,10,10,0,numeric,3130.0,591.692488,2200.0,4100.0
+elderly_total,10,10,0,numeric,686.4,136.413489,472.0,920.0
+self_care,10,10,0,numeric,471.2,93.804904,328.0,632.0
+semi_disabled,10,10,0,numeric,152.8,31.281944,104.0,208.0
+disabled,10,10,0,numeric,62.4,12.289833,40.0,80.0
+monthly_income,10,10,0,numeric,3250.0,320.156212,2700.0,3800.0

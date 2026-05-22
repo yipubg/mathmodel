@@ -1,0 +1,32 @@
+{
+  "figures": [
+    {
+      "figure_id": "fig1",
+      "question_id": "Q1",
+      "title": "老年人口预测趋势与服务需求分析",
+      "path": "paper_output/figures/fig1_population_trend.png",
+      "status": "real_result"
+    },
+    {
+      "figure_id": "fig2",
+      "question_id": "Q2",
+      "title": "服务站选址与覆盖方案",
+      "path": "paper_output/figures/fig2_station_layout.png",
+      "status": "real_result"
+    },
+    {
+      "figure_id": "fig3",
+      "question_id": "Q3",
+      "title": "定价优化与服务可及性分析",
+      "path": "paper_output/figures/fig3_pricing_analysis.png",
+      "status": "real_result"
+    },
+    {
+      "figure_id": "fig4",
+      "question_id": "Q4",
+      "title": "灵敏度分析与方案比较",
+      "path": "paper_output/figures/fig4_sensitivity_analysis.png",
+      "status": "real_result"
+    }
+  ]
+}

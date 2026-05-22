@@ -1,0 +1,305 @@
+{
+  "baseline": {
+    "name": "基线方案",
+    "num_stations": 3,
+    "total_cost": 1080000.0,
+    "coverage_rate": 0.8963060686015831,
+    "avg_satisfaction": 0.9587777777777777,
+    "total_elderly_year5": 7200,
+    "budget": 1200000
+  },
+  "scenarios": [
+    {
+      "name": "情景1:高增长",
+      "num_stations": 3,
+      "stations": {
+        "G": {
+          "size": "大型",
+          "covered": [
+            "B",
+            "C",
+            "F",
+            "J"
+          ]
+        },
+        "E": {
+          "size": "小型",
+          "covered": [
+            "E"
+          ]
+        },
+        "I": {
+          "size": "大型",
+          "covered": [
+            "D",
+            "G",
+            "H",
+            "I"
+          ]
+        }
+      },
+      "total_cost": 1080000.0,
+      "coverage_rate": 0.896333421260881,
+      "avg_satisfaction": 0.9587777777777777,
+      "total_elderly_year5": 7582,
+      "assignments": {
+        "B": "G",
+        "C": "G",
+        "D": "I",
+        "E": "E",
+        "F": "G",
+        "G": "I",
+        "H": "I",
+        "I": "I",
+        "J": "G"
+      },
+      "budget": 1200000
+    },
+    {
+      "name": "情景2:成本上升",
+      "num_stations": 3,
+      "stations": {
+        "G": {
+          "size": "大型",
+          "covered": [
+            "B",
+            "C",
+            "F",
+            "J"
+          ]
+        },
+        "E": {
+          "size": "小型",
+          "covered": [
+            "E"
+          ]
+        },
+        "I": {
+          "size": "大型",
+          "covered": [
+            "D",
+            "G",
+            "H",
+            "I"
+          ]
+        }
+      },
+      "total_cost": 1080000.0,
+      "coverage_rate": 0.8963060686015831,
+      "avg_satisfaction": 0.9587777777777777,
+      "total_elderly_year5": 7580,
+      "assignments": {
+        "B": "G",
+        "C": "G",
+        "D": "I",
+        "E": "E",
+        "F": "G",
+        "G": "I",
+        "H": "I",
+        "I": "I",
+        "J": "G"
+      },
+      "budget": 1200000
+    },
+    {
+      "name": "情景3:预算增加",
+      "num_stations": 3,
+      "stations": {
+        "J": {
+          "size": "大型",
+          "covered": [
+            "A",
+            "B",
+            "D",
+            "H"
+          ]
+        },
+        "I": {
+          "size": "大型",
+          "covered": [
+            "E",
+            "I",
+            "J"
+          ]
+        },
+        "G": {
+          "size": "大型",
+          "covered": [
+            "C",
+            "F",
+            "G"
+          ]
+        }
+      },
+      "total_cost": 1350000.0,
+      "coverage_rate": 1.0,
+      "avg_satisfaction": 0.9837999999999999,
+      "total_elderly_year5": 7580,
+      "assignments": {
+        "A": "J",
+        "B": "J",
+        "C": "G",
+        "D": "J",
+        "E": "I",
+        "F": "G",
+        "G": "G",
+        "H": "J",
+        "I": "I",
+        "J": "I"
+      },
+      "budget": 1400000
+    },
+    {
+      "name": "情景4:综合",
+      "num_stations": 4,
+      "stations": {
+        "E": {
+          "size": "小型",
+          "covered": [
+            "E"
+          ]
+        },
+        "A": {
+          "size": "中型",
+          "covered": [
+            "A",
+            "J"
+          ]
+        },
+        "G": {
+          "size": "大型",
+          "covered": [
+            "C",
+            "F",
+            "G"
+          ]
+        },
+        "D": {
+          "size": "大型",
+          "covered": [
+            "B",
+            "D",
+            "H",
+            "I"
+          ]
+        }
+      },
+      "total_cost": 1400000.0,
+      "coverage_rate": 1.0,
+      "avg_satisfaction": 0.9879,
+      "total_elderly_year5": 7582,
+      "assignments": {
+        "A": "A",
+        "B": "D",
+        "C": "G",
+        "D": "D",
+        "E": "E",
+        "F": "G",
+        "G": "G",
+        "H": "D",
+        "I": "D",
+        "J": "A"
+      },
+      "budget": 1400000
+    }
+  ],
+  "comparison": [
+    {
+      "name": "基线方案",
+      "num_stations": 3,
+      "total_cost_wan": 108.0,
+      "coverage_rate": 0.8963,
+      "avg_satisfaction": 0.9588,
+      "total_elderly": 7200
+    },
+    {
+      "name": "情景1:高增长",
+      "num_stations": 3,
+      "total_cost_wan": 108.0,
+      "coverage_rate": 0.8963,
+      "avg_satisfaction": 0.9588,
+      "total_elderly": 7582
+    },
+    {
+      "name": "情景2:成本上升",
+      "num_stations": 3,
+      "total_cost_wan": 108.0,
+      "coverage_rate": 0.8963,
+      "avg_satisfaction": 0.9588,
+      "total_elderly": 7580
+    },
+    {
+      "name": "情景3:预算增加",
+      "num_stations": 3,
+      "total_cost_wan": 135.0,
+      "coverage_rate": 1.0,
+      "avg_satisfaction": 0.9838,
+      "total_elderly": 7580
+    },
+    {
+      "name": "情景4:综合",
+      "num_stations": 4,
+      "total_cost_wan": 140.0,
+      "coverage_rate": 1.0,
+      "avg_satisfaction": 0.9879,
+      "total_elderly": 7582
+    }
+  ],
+  "sensitivity": [
+    {
+      "scenario": "情景1:高增长",
+      "delta_coverage": 0.0,
+      "delta_satisfaction": 0.0,
+      "coverage_elasticity": 0.0,
+      "satisfaction_elasticity": 0.0
+    },
+    {
+      "scenario": "情景2:成本上升",
+      "delta_coverage": 0.0,
+      "delta_satisfaction": 0.0,
+      "coverage_elasticity": 0.0,
+      "satisfaction_elasticity": 0.0
+    },
+    {
+      "scenario": "情景3:预算增加",
+      "delta_coverage": 0.1037,
+      "delta_satisfaction": 0.025,
+      "coverage_elasticity": 11.57,
+      "satisfaction_elasticity": 2.61
+    },
+    {
+      "scenario": "情景4:综合",
+      "delta_coverage": 0.1037,
+      "delta_satisfaction": 0.0291,
+      "coverage_elasticity": 11.57,
+      "satisfaction_elasticity": 3.04
+    }
+  ],
+  "uncertainty_factors": [
+    {
+      "factor": "人口结构突变(大规模拆迁/新城建设)",
+      "impact": "老年人口预测可能严重偏离",
+      "strategy": "建立动态监测机制，每2年重新校准预测模型，预留弹性站点位置"
+    },
+    {
+      "factor": "政策风险(养老补贴政策调整)",
+      "impact": "补贴减少将直接影响定价和服务可及性",
+      "strategy": "建立多级费率体系，确保核心服务在无补贴情况下也能保本运营"
+    },
+    {
+      "factor": "劳动力供给(护理人员短缺)",
+      "impact": "服务质量下降，人力成本上升",
+      "strategy": "引入智能化辅助设备，建立志愿者服务体系，与职业院校合作培养"
+    },
+    {
+      "factor": "疫情等突发公共卫生事件",
+      "impact": "服务站可能被迫关闭，上门服务需求暴增",
+      "strategy": "建立应急预案和线上服务平台，储备应急物资和人员调配方案"
+    },
+    {
+      "factor": "技术变革(远程医疗/AI护理)",
+      "impact": "传统服务模式可能被颠覆",
+      "strategy": "预留技术改造空间，逐步引入智慧养老设备和远程健康监测系统"
+    }
+  ]
+}

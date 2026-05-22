@@ -1,0 +1,44 @@
+{
+  "items": [
+    {
+      "question_id": "Q1",
+      "task": "验证Q1人口预测递推公式",
+      "status": "passed"
+    },
+    {
+      "question_id": "Q1",
+      "task": "验证Q1服务需求与消费约束",
+      "status": "passed"
+    },
+    {
+      "question_id": "Q2",
+      "task": "验证Q2选址优化约束满足",
+      "status": "passed"
+    },
+    {
+      "question_id": "Q2",
+      "task": "检查Q2未覆盖小区A原因",
+      "status": "flagged"
+    },
+    {
+      "question_id": "Q3",
+      "task": "验证Q3定价优化与利润率",
+      "status": "needs_review"
+    },
+    {
+      "question_id": "Q3",
+      "task": "验证Q3可及性分析数据",
+      "status": "passed"
+    },
+    {
+      "question_id": "Q4",
+      "task": "验证Q4情景分析参数",
+      "status": "passed"
+    },
+    {
+      "question_id": "Q4",
+      "task": "检查图表交叉引用",
+      "status": "pending"
+    }
+  ]
+}

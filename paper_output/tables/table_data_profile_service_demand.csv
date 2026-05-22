@@ -1,0 +1,5 @@
+﻿field,sample_rows,non_null_count,missing_count,inferred_type,mean,std,min,max
+service,6,6,0,text,,,,
+self_care,6,6,0,numeric,4.025,5.272867,0.0,14.0
+semi_disabled,6,6,0,numeric,7.833333,6.890009,1.0,20.0
+disabled,6,6,0,numeric,10.833333,7.174414,3.0,22.0

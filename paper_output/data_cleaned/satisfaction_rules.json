@@ -1,0 +1,74 @@
+{
+  "formula": "S = 0.2*S1 + 0.3*S2 + 0.5*S3",
+  "weights": {
+    "w1": 0.2,
+    "w2": 0.3,
+    "w3": 0.5
+  },
+  "s1_distance": [
+    {
+      "max_dist": 300,
+      "score": 1.0
+    },
+    {
+      "max_dist": 500,
+      "score": 0.9
+    },
+    {
+      "max_dist": 650,
+      "score": 0.75
+    },
+    {
+      "max_dist": 1000,
+      "score": 0.6
+    },
+    {
+      "max_dist": Infinity,
+      "score": 0.6
+    }
+  ],
+  "s2_load_response": [
+    {
+      "max_load_rate": 0.6,
+      "score": 1.0
+    },
+    {
+      "max_load_rate": 0.75,
+      "score": 0.93
+    },
+    {
+      "max_load_rate": 0.85,
+      "score": 0.85
+    },
+    {
+      "max_load_rate": 0.95,
+      "score": 0.72
+    },
+    {
+      "max_load_rate": 1.0,
+      "score": 0.6
+    },
+    {
+      "max_load_rate": Infinity,
+      "score": 0.5
+    }
+  ],
+  "s3_price": [
+    {
+      "max_premium": 0.0,
+      "score": 1.0
+    },
+    {
+      "max_premium": 0.1,
+      "score": 0.9
+    },
+    {
+      "max_premium": 0.2,
+      "score": 0.75
+    },
+    {
+      "max_premium": Infinity,
+      "score": 0.6
+    }
+  ]
+}

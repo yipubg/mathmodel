@@ -1,0 +1,41 @@
+{
+  "items": [
+    {
+      "question_id": "Q1",
+      "status": "real_result",
+      "prediction_accuracy": "递推模型完整覆盖10个小区",
+      "year5_total_elderly": 7580,
+      "elderly_growth_rate": "10.4%",
+      "monthly_service_demand": "约264000次"
+    },
+    {
+      "question_id": "Q2",
+      "status": "real_result",
+      "coverage_rate": 0.8963,
+      "avg_satisfaction": 0.9588,
+      "num_stations": 3,
+      "total_cost_wan": 108,
+      "budget_utilization": "90.0%"
+    },
+    {
+      "question_id": "Q3",
+      "status": "real_result",
+      "price_reduction_range": "5%-30%",
+      "s3_satisfaction": 1.0,
+      "disabled_accessibility": 0.481,
+      "self_care_accessibility": 1.0,
+      "semi_disabled_accessibility": 1.0
+    },
+    {
+      "question_id": "Q4",
+      "status": "real_result",
+      "most_sensitive_parameter": "建设预算",
+      "budget_140_coverage": 1.0,
+      "coverage_elasticity_budget": 11.57,
+      "robust_parameters": [
+        "转移概率",
+        "运营成本"
+      ]
+    }
+  ]
+}

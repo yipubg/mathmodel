@@ -1,0 +1,146 @@
+{
+  "year5_population": [
+    {
+      "community": "A",
+      "self_care": 516,
+      "semi_disabled": 152,
+      "disabled": 118,
+      "total": 786
+    },
+    {
+      "community": "B",
+      "self_care": 432,
+      "semi_disabled": 130,
+      "disabled": 109,
+      "total": 671
+    },
+    {
+      "community": "C",
+      "self_care": 662,
+      "semi_disabled": 199,
+      "disabled": 155,
+      "total": 1016
+    },
+    {
+      "community": "D",
+      "self_care": 388,
+      "semi_disabled": 117,
+      "disabled": 97,
+      "total": 602
+    },
+    {
+      "community": "E",
+      "self_care": 563,
+      "semi_disabled": 170,
+      "disabled": 134,
+      "total": 867
+    },
+    {
+      "community": "F",
+      "self_care": 342,
+      "semi_disabled": 102,
+      "disabled": 77,
+      "total": 521
+    },
+    {
+      "community": "G",
+      "self_care": 620,
+      "semi_disabled": 186,
+      "disabled": 147,
+      "total": 953
+    },
+    {
+      "community": "H",
+      "self_care": 410,
+      "semi_disabled": 123,
+      "disabled": 94,
+      "total": 627
+    },
+    {
+      "community": "I",
+      "self_care": 529,
+      "semi_disabled": 160,
+      "disabled": 124,
+      "total": 813
+    },
+    {
+      "community": "J",
+      "self_care": 475,
+      "semi_disabled": 141,
+      "disabled": 108,
+      "total": 724
+    }
+  ],
+  "total_elderly_year5": 7580,
+  "theoretical_demand_summary": {
+    "上门护理": 22836,
+    "助浴": 7612,
+    "助餐": 124304,
+    "康复理疗": 22772,
+    "日间照料": 81150,
+    "紧急救助": 5707
+  },
+  "constraint_summary": [
+    {
+      "community": "A",
+      "theoretical_total": 27275,
+      "constrained_total": 27275,
+      "constraint_ratio": 1.0
+    },
+    {
+      "community": "B",
+      "theoretical_total": 23628,
+      "constrained_total": 23628,
+      "constraint_ratio": 1.0
+    },
+    {
+      "community": "C",
+      "theoretical_total": 35415,
+      "constrained_total": 35415,
+      "constraint_ratio": 1.0
+    },
+    {
+      "community": "D",
+      "theoretical_total": 21174,
+      "constrained_total": 21174,
+      "constraint_ratio": 1.0
+    },
+    {
+      "community": "E",
+      "theoretical_total": 30296,
+      "constrained_total": 30296,
+      "constraint_ratio": 1.0
+    },
+    {
+      "community": "F",
+      "theoretical_total": 18058,
+      "constrained_total": 18058,
+      "constraint_ratio": 1.0
+    },
+    {
+      "community": "G",
+      "theoretical_total": 33270,
+      "constrained_total": 33270,
+      "constraint_ratio": 1.0
+    },
+    {
+      "community": "H",
+      "theoretical_total": 21793,
+      "constrained_total": 21793,
+      "constraint_ratio": 1.0
+    },
+    {
+      "community": "I",
+      "theoretical_total": 28355,
+      "constrained_total": 28355,
+      "constraint_ratio": 1.0
+    },
+    {
+      "community": "J",
+      "theoretical_total": 25118,
+      "constrained_total": 25118,
+      "constraint_ratio": 1.0
+    }
+  ],
+  "overall_constraint_ratio": 1.0
+}

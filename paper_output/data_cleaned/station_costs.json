@@ -1,0 +1,17 @@
+{
+  "小型": {
+    "construction_cost": 180000.0,
+    "daily_mgmt_cost": 2000.0,
+    "max_daily_capacity": 1000
+  },
+  "中型": {
+    "construction_cost": 320000.0,
+    "daily_mgmt_cost": 3200.0,
+    "max_daily_capacity": 2000
+  },
+  "大型": {
+    "construction_cost": 450000.0,
+    "daily_mgmt_cost": 4400.0,
+    "max_daily_capacity": 3000
+  }
+}

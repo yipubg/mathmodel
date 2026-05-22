@@ -1,0 +1,128 @@
+{
+  "num_stations": 3,
+  "total_construction_cost": 1080000.0,
+  "stations": {
+    "G": {
+      "size": "大型",
+      "covered_communities": [
+        "B",
+        "C",
+        "F",
+        "J"
+      ],
+      "daily_load": 3184.8999999999996,
+      "annual_profit": 15831327.0
+    },
+    "I": {
+      "size": "大型",
+      "covered_communities": [
+        "D",
+        "G",
+        "H",
+        "I"
+      ],
+      "daily_load": 3254.8666666666663,
+      "annual_profit": 16214395.0
+    },
+    "E": {
+      "size": "小型",
+      "covered_communities": [
+        "E"
+      ],
+      "daily_load": 971.9,
+      "annual_profit": 4591152.0
+    }
+  },
+  "coverage_rate": 0.8963060686015831,
+  "avg_satisfaction": 0.9587777777777777,
+  "assignments": {
+    "B": "G",
+    "C": "G",
+    "D": "I",
+    "E": "E",
+    "F": "G",
+    "G": "I",
+    "H": "I",
+    "I": "I",
+    "J": "G"
+  },
+  "satisfaction_scores": {
+    "B": {
+      "total": 0.9199999999999999,
+      "components": {
+        "s1": 0.6,
+        "s2": 1.0,
+        "s3": 1.0
+      }
+    },
+    "C": {
+      "total": 0.98,
+      "components": {
+        "s1": 0.9,
+        "s2": 1.0,
+        "s3": 1.0
+      }
+    },
+    "D": {
+      "total": 0.98,
+      "components": {
+        "s1": 0.9,
+        "s2": 1.0,
+        "s3": 1.0
+      }
+    },
+    "E": {
+      "total": 1.0,
+      "components": {
+        "s1": 1.0,
+        "s2": 1.0,
+        "s3": 1.0
+      }
+    },
+    "F": {
+      "total": 0.9590000000000001,
+      "components": {
+        "s1": 0.9,
+        "s2": 0.93,
+        "s3": 1.0
+      }
+    },
+    "G": {
+      "total": 0.98,
+      "components": {
+        "s1": 0.9,
+        "s2": 1.0,
+        "s3": 1.0
+      }
+    },
+    "H": {
+      "total": 0.95,
+      "components": {
+        "s1": 0.75,
+        "s2": 1.0,
+        "s3": 1.0
+      }
+    },
+    "I": {
+      "total": 0.9550000000000001,
+      "components": {
+        "s1": 1.0,
+        "s2": 0.85,
+        "s3": 1.0
+      }
+    },
+    "J": {
+      "total": 0.905,
+      "components": {
+        "s1": 0.75,
+        "s2": 0.85,
+        "s3": 1.0
+      }
+    }
+  },
+  "greedy_baseline": {
+    "num_stations": 3,
+    "coverage_rate": 0.8963060686015831,
+    "avg_satisfaction": 0.9536666666666667
+  }
+}

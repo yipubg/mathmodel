@@ -1,0 +1,57 @@
+{
+  "questions": [
+    {
+      "question_id": "Q1",
+      "title": "未来五年老人数量与服务需求预测",
+      "model_name": "Markov状态转移递推预测模型",
+      "evidence_status": "real_result",
+      "results_summary": "预测第5年末老年总人口7580人，月服务需求约26.4万次",
+      "figures": [
+        "fig1"
+      ],
+      "tables": [
+        "tab1",
+        "tab2"
+      ]
+    },
+    {
+      "question_id": "Q2",
+      "title": "服务站选址与规模优化",
+      "model_name": "多目标遗传算法(GA)+局部搜索",
+      "evidence_status": "real_result",
+      "results_summary": "最优3站点(E小型/G大型/I大型)，覆盖率89.63%，满意度0.9588，成本108万元",
+      "figures": [
+        "fig2"
+      ],
+      "tables": [
+        "tab3"
+      ]
+    },
+    {
+      "question_id": "Q3",
+      "title": "服务定价与政府补贴优化",
+      "model_name": "非线性约束优化(网格搜索)",
+      "evidence_status": "real_result",
+      "results_summary": "服务价格下降5-30%，价格满意度满分，失能老人可及性48.1%",
+      "figures": [
+        "fig3"
+      ],
+      "tables": [
+        "tab4"
+      ]
+    },
+    {
+      "question_id": "Q4",
+      "title": "灵敏度分析与方案比较",
+      "model_name": "情景分析与敏感性测试",
+      "evidence_status": "real_result",
+      "results_summary": "预算增至140万可实现100%覆盖，模型对预算参数最敏感",
+      "figures": [
+        "fig4"
+      ],
+      "tables": [
+        "tab5"
+      ]
+    }
+  ]
+}

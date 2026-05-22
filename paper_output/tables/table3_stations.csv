@@ -1,0 +1,4 @@
+station_location,size,covered_communities,daily_load
+G,大型,"B, C, F, J",3184.9
+I,大型,"D, G, H, I",3254.9
+E,小型,E,971.9

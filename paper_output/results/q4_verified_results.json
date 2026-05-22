@@ -1,0 +1,76 @@
+{
+  "baseline": {
+    "num_stations": 3,
+    "total_cost": 1080000.0,
+    "coverage_rate": 0.8963,
+    "avg_satisfaction": 0.8244,
+    "total_elderly": 7580,
+    "stations": {
+      "E": {
+        "size": "小型",
+        "load": 971.9,
+        "capacity": 1000
+      },
+      "G": {
+        "size": "大型",
+        "load": 3184.8999999999996,
+        "capacity": 3000
+      },
+      "I": {
+        "size": "大型",
+        "load": 3254.8666666666663,
+        "capacity": 3000
+      }
+    }
+  },
+  "scenario1": {
+    "num_stations": 3,
+    "total_cost": 1080000.0,
+    "coverage_rate": 0.8963,
+    "avg_satisfaction": 0.84,
+    "total_elderly": 7582
+  },
+  "scenario2": {
+    "num_stations": 3,
+    "total_cost": 1080000.0,
+    "coverage_rate": 0.8963,
+    "avg_satisfaction": 0.8244,
+    "total_elderly": 7580
+  },
+  "scenario3": {
+    "num_stations": 4,
+    "total_cost": 1400000.0,
+    "coverage_rate": 1.0,
+    "avg_satisfaction": 0.903,
+    "total_elderly": 7580,
+    "stations": {
+      "G": {
+        "size": "中型",
+        "load": 1680.0666666666666,
+        "capacity": 2000
+      },
+      "E": {
+        "size": "大型",
+        "load": 2943.833333333333,
+        "capacity": 3000
+      },
+      "A": {
+        "size": "小型",
+        "load": 869.4,
+        "capacity": 1000
+      },
+      "J": {
+        "size": "大型",
+        "load": 2787.7666666666664,
+        "capacity": 3000
+      }
+    }
+  },
+  "scenario4": {
+    "num_stations": 4,
+    "total_cost": 1400000.0,
+    "coverage_rate": 1.0,
+    "avg_satisfaction": 0.908,
+    "total_elderly": 7582
+  }
+}

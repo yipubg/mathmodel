@@ -1,0 +1,4 @@
+﻿field,sample_rows,non_null_count,missing_count,inferred_type,mean,std,min,max
+service,6,6,0,text,,,,
+revenue_per_time,6,6,0,numeric,18.833333,10.652334,0.0,30.0
+cost_per_time,6,6,0,numeric,16.5,6.525591,8.0,24.0

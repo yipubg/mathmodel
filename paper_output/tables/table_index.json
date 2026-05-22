@@ -1,0 +1,39 @@
+{
+  "tables": [
+    {
+      "table_id": "tab1",
+      "question_id": "Q1",
+      "title": "第5年末各小区老年人口预测",
+      "path": "paper_output/tables/table1_population.csv",
+      "status": "real_result"
+    },
+    {
+      "table_id": "tab2",
+      "question_id": "Q1",
+      "title": "第5年末各项服务理论月需求总量",
+      "path": "paper_output/tables/table2_demand.csv",
+      "status": "real_result"
+    },
+    {
+      "table_id": "tab3",
+      "question_id": "Q2",
+      "title": "最优服务站配置方案",
+      "path": "paper_output/tables/table3_stations.csv",
+      "status": "real_result"
+    },
+    {
+      "table_id": "tab4",
+      "question_id": "Q3",
+      "title": "各项服务最优定价方案",
+      "path": "paper_output/tables/table4_pricing.csv",
+      "status": "real_result"
+    },
+    {
+      "table_id": "tab5",
+      "question_id": "Q4",
+      "title": "各情景灵敏度分析详细对比数据",
+      "path": "paper_output/tables/table5_sensitivity.csv",
+      "status": "real_result"
+    }
+  ]
+}
