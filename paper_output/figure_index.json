@@ -27,6 +27,34 @@
       "title": "灵敏度分析与方案比较",
       "path": "paper_output/figures/fig4_sensitivity_analysis.png",
       "status": "real_result"
+    },
+    {
+      "figure_id": "fig5",
+      "question_id": "Q1",
+      "title": "基线模型对比：Markov状态转移 vs 线性增长",
+      "path": "paper_output/figures/fig5_q1_linear_baseline.png",
+      "status": "real_result"
+    },
+    {
+      "figure_id": "fig6",
+      "question_id": "Q2",
+      "title": "穷举法验证：GA+LS解的最优性",
+      "path": "paper_output/figures/fig6_q2_exhaustive.png",
+      "status": "real_result"
+    },
+    {
+      "figure_id": "fig7",
+      "question_id": "Q2",
+      "title": "贪心算法 vs GA+LS对比",
+      "path": "paper_output/figures/fig7_q2_greedy_vs_ga.png",
+      "status": "real_result"
+    },
+    {
+      "figure_id": "fig8",
+      "question_id": "Q3",
+      "title": "标准价格基线 vs 最优定价方案",
+      "path": "paper_output/figures/fig8_q3_pricing_comparison.png",
+      "status": "real_result"
     }
   ]
 }

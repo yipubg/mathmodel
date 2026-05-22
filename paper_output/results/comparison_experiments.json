@@ -1,0 +1,349 @@
+{
+  "q1_linear_baseline": {
+    "initial": {
+      "total": 6864,
+      "self_care": 4712,
+      "semi_disabled": 1528,
+      "disabled": 624
+    },
+    "year5_markov": {
+      "total": 7580,
+      "self_care": 4937,
+      "semi_disabled": 1480,
+      "disabled": 1163,
+      "self_care_pct": 65.1,
+      "semi_pct": 19.5,
+      "disabled_pct": 15.3
+    },
+    "year5_linear": {
+      "total": 7578,
+      "self_care": 5913,
+      "semi_disabled": 1182,
+      "disabled": 483,
+      "self_care_pct": 78.0,
+      "semi_pct": 15.6,
+      "disabled_pct": 6.4
+    },
+    "key_finding": "线性模型完全丧失对失能人口的预测能力（失能-976人→483人），失能老人恰恰是服务需求最集中、资源消耗最大的群体。",
+    "yearly_comparison": [
+      {
+        "year": 0,
+        "markov_total": 6864,
+        "markov_self_care": 4712,
+        "markov_semi": 1528,
+        "markov_disabled": 624,
+        "linear_total": 6864,
+        "linear_self_care": 4712,
+        "linear_semi": 1528,
+        "linear_disabled": 624
+      },
+      {
+        "year": 1,
+        "markov_total": 7002,
+        "markov_self_care": 4745,
+        "markov_semi": 1511,
+        "markov_disabled": 746,
+        "linear_total": 7002,
+        "linear_self_care": 4957,
+        "linear_semi": 1452,
+        "linear_disabled": 593
+      },
+      {
+        "year": 2,
+        "markov_total": 7142,
+        "markov_self_care": 4784,
+        "markov_semi": 1498,
+        "markov_disabled": 860,
+        "linear_total": 7141,
+        "linear_self_care": 5199,
+        "linear_semi": 1379,
+        "linear_disabled": 563
+      },
+      {
+        "year": 3,
+        "markov_total": 7285,
+        "markov_self_care": 4829,
+        "markov_semi": 1489,
+        "markov_disabled": 967,
+        "linear_total": 7284,
+        "linear_self_care": 5439,
+        "linear_semi": 1310,
+        "linear_disabled": 535
+      },
+      {
+        "year": 4,
+        "markov_total": 7431,
+        "markov_self_care": 4880,
+        "markov_semi": 1483,
+        "markov_disabled": 1068,
+        "linear_total": 7429,
+        "linear_self_care": 5677,
+        "linear_semi": 1244,
+        "linear_disabled": 508
+      },
+      {
+        "year": 5,
+        "markov_total": 7580,
+        "markov_self_care": 4937,
+        "markov_semi": 1480,
+        "markov_disabled": 1163,
+        "linear_total": 7578,
+        "linear_self_care": 5913,
+        "linear_semi": 1182,
+        "linear_disabled": 483
+      }
+    ]
+  },
+  "q2_exhaustive": {
+    "exhaustive": {
+      "search_space": 1048576,
+      "evaluated": 1048576,
+      "feasible": 15207,
+      "elapsed_seconds": 10.9,
+      "best_solution": {
+        "code": 209152,
+        "sizes": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          3,
+          0,
+          3,
+          0
+        ],
+        "stations": {
+          "E": "小型",
+          "G": "大型",
+          "I": "大型"
+        },
+        "fitness": 0.8163985898563473
+      },
+      "best_coverage": 0.8963,
+      "best_satisfaction": 0.8244,
+      "best_fitness": 0.816399,
+      "top10": [
+        {
+          "code": 209152,
+          "stations": {
+            "E": "小型",
+            "G": "大型",
+            "I": "大型"
+          },
+          "fitness": 0.816399,
+          "coverage": 0.8963,
+          "satisfaction": 0.8244,
+          "cost": 1080000.0
+        },
+        {
+          "code": 209920,
+          "stations": {
+            "F": "小型",
+            "G": "大型",
+            "I": "大型"
+          },
+          "fitness": 0.815287,
+          "coverage": 0.8963,
+          "satisfaction": 0.8222,
+          "cost": 1080000.0
+        },
+        {
+          "code": 12592,
+          "stations": {
+            "C": "大型",
+            "E": "小型",
+            "G": "大型"
+          },
+          "fitness": 0.81251,
+          "coverage": 0.8963,
+          "satisfaction": 0.8167,
+          "cost": 1080000.0
+        },
+        {
+          "code": 13360,
+          "stations": {
+            "C": "大型",
+            "F": "小型",
+            "G": "大型"
+          },
+          "fitness": 0.811399,
+          "coverage": 0.8963,
+          "satisfaction": 0.8144,
+          "cost": 1080000.0
+        },
+        {
+          "code": 143392,
+          "stations": {
+            "C": "中型",
+            "G": "大型",
+            "I": "中型"
+          },
+          "fitness": 0.805323,
+          "coverage": 0.8963,
+          "satisfaction": 0.838,
+          "cost": 1090000.0
+        },
+        {
+          "code": 196912,
+          "stations": {
+            "C": "大型",
+            "E": "小型",
+            "I": "大型"
+          },
+          "fitness": 0.802049,
+          "coverage": 0.8963,
+          "satisfaction": 0.8398,
+          "cost": 1080000.0
+        },
+        {
+          "code": 197680,
+          "stations": {
+            "C": "大型",
+            "F": "小型",
+            "I": "大型"
+          },
+          "fitness": 0.800937,
+          "coverage": 0.8963,
+          "satisfaction": 0.8376,
+          "cost": 1080000.0
+        },
+        {
+          "code": 200752,
+          "stations": {
+            "C": "大型",
+            "G": "小型",
+            "I": "大型"
+          },
+          "fitness": 0.800937,
+          "coverage": 0.8963,
+          "satisfaction": 0.8376,
+          "cost": 1080000.0
+        },
+        {
+          "code": 197152,
+          "stations": {
+            "C": "中型",
+            "E": "中型",
+            "I": "大型"
+          },
+          "fitness": 0.795507,
+          "coverage": 0.8963,
+          "satisfaction": 0.8391,
+          "cost": 1090000.0
+        },
+        {
+          "code": 204832,
+          "stations": {
+            "C": "中型",
+            "G": "中型",
+            "I": "大型"
+          },
+          "fitness": 0.794396,
+          "coverage": 0.8963,
+          "satisfaction": 0.8369,
+          "cost": 1090000.0
+        }
+      ]
+    },
+    "ga_ls": {
+      "stations": {
+        "G": "大型",
+        "I": "大型",
+        "E": "小型"
+      },
+      "coverage": 0.8963,
+      "satisfaction": 0.8244,
+      "fitness": 0.816399,
+      "cost": 1080000.0
+    },
+    "gap_fitness": 0.0,
+    "gap_coverage": -0.0,
+    "gap_satisfaction": -0.0,
+    "conclusion": "GA+LS找到全局最优解"
+  },
+  "q2_greedy_vs_ga": {
+    "greedy": {
+      "stations": {
+        "C": "大型",
+        "G": "大型",
+        "E": "小型"
+      },
+      "num_stations": 3,
+      "coverage": 0.8963,
+      "satisfaction": 0.8167,
+      "fitness": 0.8125,
+      "cost": 1080000.0
+    },
+    "ga_ls": {
+      "stations": {
+        "G": "大型",
+        "I": "大型",
+        "E": "小型"
+      },
+      "num_stations": 3,
+      "coverage": 0.8963,
+      "satisfaction": 0.8244,
+      "fitness": 0.8164,
+      "cost": 1080000.0
+    },
+    "improvement": {
+      "coverage_pp": 0.0,
+      "satisfaction": 0.0078,
+      "fitness": 0.0039
+    }
+  },
+  "q3_standard_price": {
+    "station_profits": {
+      "G": {
+        "size": "大型",
+        "annual_operating": 1628500.0,
+        "standard": {
+          "annual_profit": 6063949.0,
+          "profit_rate": 272.4,
+          "s3": 1.0
+        },
+        "optimal": {
+          "annual_profit": 1727867.0,
+          "profit_rate": 6.1,
+          "s3": 1.0
+        }
+      },
+      "I": {
+        "size": "大型",
+        "annual_operating": 1628500.0,
+        "standard": {
+          "annual_profit": 6176316.0,
+          "profit_rate": 279.3,
+          "s3": 1.0
+        },
+        "optimal": {
+          "annual_profit": 1661816.0,
+          "profit_rate": 2.0,
+          "s3": 1.0
+        }
+      },
+      "E": {
+        "size": "小型",
+        "annual_operating": 739000.0,
+        "standard": {
+          "annual_profit": 1925871.0,
+          "profit_rate": 160.6,
+          "s3": 1.0
+        },
+        "optimal": {
+          "annual_profit": 741028.0,
+          "profit_rate": 0.3,
+          "s3": 1.0
+        }
+      }
+    },
+    "total_standard_profit": 14166136.0,
+    "total_optimal_profit": 4130711.0,
+    "average_standard_rate": 237.4,
+    "average_optimal_rate": 2.8,
+    "profit_reduction": 10035425.0,
+    "key_finding": "标准价格下平均利润率237.4%，远超8%上限，有充分降价空间让利于老人。"
+  }
+}
